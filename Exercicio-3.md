@@ -29,24 +29,18 @@ O semáforo tem de ser declarado com um valor de contator igual a zero.
 
 Após isso definem-se as duas threads:
 
->/*
->  Aqui eh a Thread 1.
->  Quando a thread 2 envia o sinal, ela desliga o LED Vermelho
->  e liga o LED Azul
->*/
->// Declara um stack de 128 bytes de forma global.
->NIL_WORKING_AREA(waThread1, 128);
->// Funcao da thread 1
->NIL_THREAD(Thread1, arg) {
->  while (TRUE) {
->    /* Executa a funcao e espera pelo sinal da Thread2
->      Quando recebido,
->      digitalWrite(), determina qual led deve apagar (LOW), e qual acender (HIGH).
->    */
->    nilSemWait(&sem);
->    digitalWrite(LED_PIN, LOW);
->    digitalWrite(LED_PIN_BLUE, HIGH);
->    
->  }
->}
->
+### Thread 1
+
+A thread 1 é executada no primeiro momento e para, esperando o sinal da thread 2.
+
+Quando recebe o sinal da thread 2 passa a executar seu codigo, de onde havia parado. Ligando o LED vermelho, e desligando o LED azul.
+
+### Thread 2
+
+A thread 2 comanda a execução do programa, determinando quando a thread 1 será executada. Antes de passar o sinal à thread 1, ela liga o LED vermelho, espera 1 segundo. Após passar o sinal à thread 1, ela espera 1 segundo e desliga o LED azul.
+
+### Setup
+
+Para que o programa funcione, é necessario declarar as threads previamente e inicializar o sistema.
+
+Tambem é necessário especificar que o pino 9 será usado para output.
