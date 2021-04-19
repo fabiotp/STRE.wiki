@@ -2,3 +2,30 @@
 
 Este exercicio demonstra como o Arduino recebe input via um de seus pinos.
 
+***
+> São necessários:
+> 1. Arduino
+> 2. Botão ou chave (switch)
+> 3. Resistor de 10k ohms
+> 4. Jumpers
+> 5. Protoboard
+***
+## Circúito
+
+Em uma protoboard, deve-se ligar o resistor de 220 ohms à entrada do pino 13.
+
+O LED deve ter ligação com o resistor e o pino GND.
+
+## Código
+O código a ser executado está na pasta "exercicio1".
+
+A função "setup( )", tem de ser executada antes, para determinar previamente as variaveis necessárias para a execução do programa.
+
+Após isso o programa entra em Loop até que o Arduino seja Desligao
+
+O programa alterna o pino 13 em dois estados, HIGH e LOW, ou ligado e desligado.
+
+Após cada estado, há um delay de 1 segundo para que se possa ver facilmente sua alternância.
+
+Desta forma o LED pisca intermitentemente.
+
