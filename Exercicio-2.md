@@ -16,6 +16,8 @@ Com o botão na protoboard, liga-se sua entrada à entrada de 5V do Arduino
 
 Uma das saidas deve ser ligada ao pino 2 do Arduino. A outra deve ser ligada ao GND, com o resistor entre o botao e o pino.
 
+[Esquema Circuito](https://drive.google.com/file/d/1X-Ymaxd0QXdvO0aPLCeuvaYJkQfZssBN/view?usp=sharing)
+
 ## Código
 O código a ser executado está na pasta "exercicio2".
 
@@ -29,3 +31,4 @@ O programa lê o sinal do botão e mostra no monitor o resultado.
 Caso o botão não esteja sendo presionado, mostra-se "0".
 Com o botão apertado, o monitor mostra "1".
 
+[Circuito em Funcionamento](https://drive.google.com/file/d/1zCV_WwlsCm5KE2hgPOBmbLkPjK_L8DSb/view?usp=sharing)
