@@ -2,8 +2,8 @@
 
 Como extra, este exercicio adiciona mais uma thread, a fim de demonstrar de mais uma forma como as threads e semáforos funcionam.
 
-Este exercício demonstra o funcionamento de semáforos e threads no Arduino, utilizando a biblioteca [NilRTOS](https://github.com/greiman/NilRTOS-
-Arduino).
+Este exercício demonstra o funcionamento de semáforos e threads no Arduino, utilizando a biblioteca 
+[NilRTOS](https://github.com/greiman/NilRTOS-Arduino).
 
 ***
 > São necessários:
