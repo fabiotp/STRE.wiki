@@ -10,6 +10,8 @@ O pino 13 possui um LED atrelado a ele. Neste exercício coloca-se mais LED à p
 > 1. Arduino
 > 2. LED
 > 3. Resistor de 220 ohms
+> 4. Jumpers
+> 5. Protoboard
 ***
 ## Circúito
 
