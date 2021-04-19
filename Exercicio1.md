@@ -1,7 +1,26 @@
 # Blinker
 
-O primeiro exercício demonstra fazer um LED piscar intermitentemente.
+O primeiro exercício demonstra como fazer um LED piscar intermitentemente.
 
-A porta 13 do Arduino UNO, é atrelada a um led embutido nele.
-Como mostrado na seguinte figura, liga-se o LED vermelho ao pino 13
+O pino 13 possui um LED atrelado a ele. Neste exercício coloca-se mais LED à porta 13, a fim de verificar como funcionam os pinos em modo OUTPUT.
 
+
+***
+> São necessários:
+> 1. Arduino
+> 2. LED
+> 3. Resistor de 220 ohms
+***
+
+## Código
+O código a ser executado está na pasta "exercicio1".
+
+A função "setup( )", tem de ser executada antes, para determinar previamente as variaveis necessárias para a execução do programa.
+
+Após isso o programa entra em Loop até que o Arduino seja Desligao
+
+O programa alterna o pino 13 em dois estados, HIGH e LOW, ou ligado e desligado.
+
+Após cada estado, há um delay de 1 segundo para que se possa ver facilmente sua alternância.
+
+Desta forma o LED pisca intermitentemente.
