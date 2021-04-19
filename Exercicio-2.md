@@ -24,7 +24,7 @@ O código a ser executado está na pasta "exercicio2".
 A função "setup( )", tem de ser executada antes, para determinar previamente as variaveis necessárias para a execução do programa.
 Neste caso, ela inicia o modo do pino 2 para "INPUT", ou seja, apto a receber um sinal.
 
-Após isso o programa entra em Loop até que o Arduino seja desligao
+Após isso o programa entra em Loop até que o Arduino seja desligado.
 
 O programa lê o sinal do botão e mostra no monitor o resultado.
 
