@@ -5,27 +5,48 @@ Este exercício demonstra o funcionamento de semáforos e threads no Arduino, ut
 ***
 > São necessários:
 > 1. Arduino
-> 2. Botão ou chave (switch)
-> 3. Resistor de 10k ohms
+> 2. 2x LED (Vermelho e Azul)
+> 3. 2x Resistor de 220 ohms
 > 4. Jumpers
 > 5. Protoboard
 ***
 ## Circúito
 
-Com o botão na protoboard, liga-se sua entrada à entrada de 5V do Arduino
+O LED vermelho deve ser ligado ao pino 13, junto a um resistor de 220 ohms.
 
-Uma das saidas deve ser ligada ao pino 2 do Arduino. A outra deve ser ligada ao GND, com o resistor entre o botao e o pino.
+O LED azul deve ser ligado ao pino 9, junto a um resistor de 220 ohms.
+
+[Esquema Circuito](https://drive.google.com/file/d/17X3HTiYvyShTlcbfGWjG_tQrtanhv8KF/view?usp=sharing)
 
 ## Código
-O código a ser executado está na pasta "exercicio2".
+O código a ser executado está na pasta "exercicio3".
 
-A função "setup( )", tem de ser executada antes, para determinar previamente as variaveis necessárias para a execução do programa.
-Neste caso, ela inicia o modo do pino 2 para "INPUT", ou seja, apto a receber um sinal.
+Primeiramente inclui-se a biblioteca "NilRTOS"
 
-Após isso o programa entra em Loop até que o Arduino seja desligao
+Definem-se os numeros dos pinos a serem usados a duas variáveis, A13 e A9
 
-O programa lê o sinal do botão e mostra no monitor o resultado.
+O semáforo tem de ser declarado com um valor de contator igual a zero.
 
-Caso o botão não esteja sendo presionado, mostra-se "0".
-Com o botão apertado, o monitor mostra "1".
+Após isso definem-se as duas threads:
 
+>/*
+>  Aqui eh a Thread 1.
+>  Quando a thread 2 envia o sinal, ela desliga o LED Vermelho
+>  e liga o LED Azul
+>*/
+>// Declara um stack de 128 bytes de forma global.
+>NIL_WORKING_AREA(waThread1, 128);
+>// Funcao da thread 1
+>NIL_THREAD(Thread1, arg) {
+>  while (TRUE) {
+>    /* Executa a funcao e espera pelo sinal da Thread2
+>      Quando recebido,
+>      digitalWrite(), determina qual led deve apagar (LOW), e qual acender (HIGH).
+>    */
+>    nilSemWait(&sem);
+>    digitalWrite(LED_PIN, LOW);
+>    digitalWrite(LED_PIN_BLUE, HIGH);
+>    
+>  }
+>}
+>
