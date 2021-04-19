@@ -26,7 +26,7 @@ O código a ser executado está na pasta "exercicio1".
 
 A função "setup( )", tem de ser executada antes, para determinar previamente as variaveis necessárias para a execução do programa.
 
-Após isso o programa entra em Loop até que o Arduino seja Desligao
+Após isso o programa entra em Loop até que o Arduino seja desligado.
 
 O programa alterna o pino 13 em dois estados, HIGH e LOW, ou ligado e desligado.
 
