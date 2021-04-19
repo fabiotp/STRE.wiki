@@ -20,4 +20,4 @@ Construir algorítmos para sincronização e comunicação.
 ### Específicos
 1. Aprender a utilizar o Arduino para implementar alguns algoritmos conhecidos.
 2. Conhecer as ferramentas para realizar sincronização das tarefas.
-3. Explorar teorias que poderão ser utilizadas no Proeto Final da disciplina
+3. Explorar teorias que poderão ser utilizadas no Projeto Final da disciplina
