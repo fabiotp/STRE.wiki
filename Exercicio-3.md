@@ -44,3 +44,5 @@ A thread 2 comanda a execução do programa, determinando quando a thread 1 ser�
 Para que o programa funcione, é necessario declarar as threads previamente e inicializar o sistema.
 
 Tambem é necessário especificar que o pino 9 será usado para output.
+
+[Execução do Programa](https://drive.google.com/file/d/1lGCAUDl07tRyxUfndGoxjQmxSNpgVO-Y/view?usp=sharing)
