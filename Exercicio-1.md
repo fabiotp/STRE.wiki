@@ -19,6 +19,8 @@ Em uma protoboard, deve-se ligar o resistor de 220 ohms à entrada do pino 13.
 
 O LED deve ter ligação com o resistor e o pino GND.
 
+![Esquema do circuito](https://drive.google.com/file/d/1FEQ5Wd2v6snHKPY7JlSc8WZ4pXPGzr3J/view?usp=sharing)
+
 ## Código
 O código a ser executado está na pasta "exercicio1".
 
