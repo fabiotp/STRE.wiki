@@ -15,7 +15,7 @@ O pino 13 possui um LED atrelado a ele. Neste exercício coloca-se mais LED à p
 ***
 ## Circúito
 
-Em uma protoboard, deve-se ligar o resistor de 220 ohms à entrada do pino 13.
+Na protoboard, deve-se ligar o resistor de 220 ohms à entrada do pino 13.
 
 O LED deve ter ligação com o resistor e o pino GND.
 
